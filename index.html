@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Eyes Animation</title>
+
+<style>
+body{
+    background-color: black;
+}
+
+
+section{
+    display: flex;
+    justify-content: center; 
+    align-items: center;
+    gap: 30px; 
+    margin: 200px;
+}
+
+
+.div1, .div2{
+    width: 200px;
+    height: 200px;
+    background-color: white;
+    border-radius: 20px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.circl1{
+    background-color: black;
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    position: relative;
+
+    animation: moveEye 1s infinite alternate;
+}
+
+
+.circl1::after{
+    content: "";
+    width: 30px;
+    height: 30px;
+    background-color: white;
+    border-radius: 50%;
+    position: absolute;
+    top: 20px;
+    left: 20px;
+}
+
+
+@keyframes moveEye{
+    0%{
+        transform: translateX(-20px);
+    }
+    100%{
+        transform: translateX(20px);
+    }
+}
+
+
+h1{
+    color: white;
+    text-align: center;
+}
+</style>
+
+</head>
+
+<body>
+
+
+
+<section>
+
+    <div class="div1">
+        <div class="circl1"></div>
+    </div>
+
+    <div class="div2">
+        <div class="circl1"></div>
+    </div>
+
+</section>
+
+</body>
+</html>
